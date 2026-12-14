@@ -1,7 +1,7 @@
 <h1 align="center">Kevin Martínez Palmieri</h1>
 
 <p align="center">
-  <em>Full Stack Developer · Colombia</em><br/>
+  <em>Full Stack Developer · Cartagena de Indias, Colombia</em><br/>
   <sub>Código limpio, entregas puntuales.</sub>
 </p>
 
@@ -17,6 +17,10 @@
   <b>Next.js</b>, y la nube que los mantiene en pie. Trabajo a diario con agentes de IA.
 </p>
 
+<p align="center">
+  <sub>5+ años de experiencia · 2/2 hackatones ganadas · 25+ repositorios</sub>
+</p>
+
 ---
 
 ## Trabajo
@@ -26,13 +30,13 @@
     <td width="50%" valign="top">
       <a href="https://www.tiendura.co"><img src="./img/proyectos/tiendura.jpg" alt="Tiendura" width="100%"/></a><br/>
       <b>Tiendura</b><br/>
-      Marketplace local, de la idea a producción.<br/>
+      Marketplace local que conecta compradores y vendedores de su ciudad.<br/>
       <sub>Next.js · TypeScript · PostgreSQL</sub>
     </td>
     <td width="50%" valign="top">
       <img src="./img/proyectos/ninja-arena.jpg" alt="Ninja Arena" width="100%"/><br/>
       <b>Ninja Arena</b><br/>
-      Juego multijugador en Roblox.<br/>
+      Simulador shinobi multijugador en Roblox, con clanes y un mundo vivo.<br/>
       <sub>Roblox · Luau</sub>
     </td>
   </tr>
@@ -40,7 +44,7 @@
     <td width="50%" valign="top">
       <a href="https://martinezpke.github.io/Hompi/"><img src="./img/proyectos/hompi-panel.png" alt="Hompi" width="100%"/></a><br/>
       <b>Hompi</b><br/>
-      Compañero de escritorio para macOS.<br/>
+      Compañero de escritorio para macOS que sigue a Claude Code y OpenCode desde el notch.<br/>
       <sub>Swift · Node.js · IA local</sub>
     </td>
     <td width="50%" valign="top">
@@ -65,5 +69,5 @@ La experiencia completa está en el [portafolio](https://github.com/martinezpke/
 ---
 
 <p align="center">
-  <sub>Kevin Martínez Palmieri · Colombia</sub>
+  <sub>Kevin Martínez Palmieri · Cartagena de Indias, Colombia</sub>
 </p>
