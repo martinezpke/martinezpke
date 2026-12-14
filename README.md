@@ -9,7 +9,6 @@
   <a href="https://github.com/martinezpke/porfolio">Portafolio</a> ·
   <a href="https://www.linkedin.com/in/kevin-mart%C3%ADnez-130910271/">LinkedIn</a> ·
   <a href="https://github.com/martinezpke">GitHub</a> ·
-  <a href="mailto:martinezpke26@gmail.com">Correo</a> ·
   <a href="https://x.com/KemapaDev">X</a>
 </p>
 
@@ -66,5 +65,5 @@ La experiencia completa está en el [portafolio](https://github.com/martinezpke/
 ---
 
 <p align="center">
-  <sub>Kevin Martínez Palmieri · Colombia · <a href="mailto:martinezpke26@gmail.com">martinezpke26@gmail.com</a></sub>
+  <sub>Kevin Martínez Palmieri · Colombia</sub>
 </p>
